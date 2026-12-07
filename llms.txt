@@ -1,0 +1,34 @@
+# Cerebro Analytics
+
+> Harare-based creative and digital studio helping businesses build clearer brands, better websites, and more effective marketing. Zimbabwe is our home market; we also work remotely with clients across Africa and worldwide.
+
+## Key links
+- [Official website](https://cerebroanalytics.co.zw/)
+- [Portfolio and selected work](https://cerebroanalytics.co.zw/portfolio.html)
+- [Selected work](https://cerebroanalytics.co.zw/#work)
+- [Services overview](https://cerebroanalytics.co.zw/#services)
+- [Process](https://cerebroanalytics.co.zw/#process)
+- [Contact and project enquiries](https://cerebroanalytics.co.zw/#contact)
+- [Privacy policy](https://cerebroanalytics.co.zw/privacy-policy.html)
+- [Sitemap](https://cerebroanalytics.co.zw/sitemap.xml)
+- [Full company and service profile](https://cerebroanalytics.co.zw/llms-full.txt)
+
+## Services
+- Website design and development
+- Search engine optimization (SEO) and local search
+- Meta Business Suite setup and Meta Ads management
+- Social media marketing, analytics, and campaign reporting
+- Brand identity and graphic design
+- Data analytics, SQL reporting, and Power BI dashboards
+- Power Automate workflows and business process automation
+- Local LLM setup and integration, including Qwen with Ollama
+- Microsoft 365 business email setup and mailbox migration
+
+## Contact
+- Email: [info@cerebroanalytics.co.zw](mailto:info@cerebroanalytics.co.zw)
+- Phone and WhatsApp: [+263 71 938 1251](https://wa.me/263719381251)
+
+## Social profiles
+- [Facebook](https://www.facebook.com/share/19neuLSArn/?mibextid=wwXIfr)
+- [LinkedIn](https://www.linkedin.com/in/mauswa/)
+- [Instagram](https://www.instagram.com/martinmushure/)

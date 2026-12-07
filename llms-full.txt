@@ -1,0 +1,61 @@
+# Cerebro Analytics — Company and Service Profile
+
+## Company
+Cerebro Analytics is a Harare-based creative and digital studio. Zimbabwe is its home market, and the studio also works remotely with clients across Africa and worldwide. Its positioning is: “Insight. Strategy. Growth.”
+
+The studio helps organizations communicate clearly, build trust online, and make more informed marketing and business decisions through design, websites, marketing, and analytics.
+
+## Services
+
+### Website design and development
+Responsive business, portfolio, landing-page, e-commerce, and organization websites; website redesign and maintenance; and custom web applications and integrations.
+
+### Search engine optimization
+Technical and on-page SEO, keyword research, local SEO, content optimisation, Google Business Profile support, and website performance improvements.
+
+### Digital marketing
+Digital strategy, Meta Business Suite setup, Meta Ads management, social media and content marketing, campaign reporting, lead generation, conversion improvement, and social media analytics.
+
+### Branding and graphic design
+Brand identity, logo design, brand guidelines, company profiles, business cards, flyers, brochures, posters, presentations, and social media graphics.
+
+### Analytics and business intelligence
+Google Analytics setup and tracking, social media analytics, SQL querying and reporting, data analysis, business intelligence, and Power BI dashboards for sales, finance, operations, and performance reporting.
+
+### AI and workflow support
+Power Automate workflows for approvals, alerts, reporting, and follow-up; practical AI consulting; and local language model setup and workflow integration, including Qwen models through tools such as Ollama.
+
+### Microsoft 365 business email
+Domain-based business email setup, mailbox configuration, Outlook setup across devices, mailbox migration, staff onboarding, and connecting email to Power Automate workflows.
+
+### Video and content production
+Promotional and social media video content, corporate video, and short-form video editing.
+
+## Work
+Selected website builds and creative projects are presented in the portfolio. Visitors can filter the work by Websites and Branding. Website projects include previews and links where available.
+
+Portfolio: https://cerebroanalytics.co.zw/#work
+Portfolio page: https://cerebroanalytics.co.zw/portfolio.html
+Downloadable portfolio PDF: https://cerebroanalytics.co.zw/assets/cerebro-portfolio.pdf
+
+## Service area
+Based in Harare, Zimbabwe, and serving clients worldwide, including throughout Zimbabwe and across Africa.
+
+## Contact
+Website: https://cerebroanalytics.co.zw/
+Email: info@cerebroanalytics.co.zw
+Phone and WhatsApp: +263 71 938 1251
+Project enquiries: https://cerebroanalytics.co.zw/#contact
+
+## Social profiles
+Facebook: https://www.facebook.com/share/19neuLSArn/?mibextid=wwXIfr
+LinkedIn: https://www.linkedin.com/in/mauswa/
+Instagram: https://www.instagram.com/martinmushure/
+
+## Important URLs
+Home: https://cerebroanalytics.co.zw/
+Services section: https://cerebroanalytics.co.zw/#services
+Process: https://cerebroanalytics.co.zw/#process
+Contact: https://cerebroanalytics.co.zw/#contact
+Privacy policy: https://cerebroanalytics.co.zw/privacy-policy.html
+Sitemap: https://cerebroanalytics.co.zw/sitemap.xml

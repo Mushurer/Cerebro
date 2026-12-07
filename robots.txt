@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cerebroanalytics.co.zw/sitemap.xml
